@@ -7,7 +7,7 @@
 </div>
 <h1 align="center">AteVim</h1>
 
-🌌 **Atevim** is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
+**Atevim** is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
 
 > Minimal. Native Vim keymaps. Built for speed on Windows and beyond.
 
@@ -40,7 +40,7 @@
 
 Use the **`start`** branch for a clean starter template, or **`main`** for the full personal configuration and plugins.
 
-### 🪟 Windows (PowerShell)
+### 💻 Windows (PowerShell)
 
 1. Make a backup of your current Neovim config (optional):
    ```powershell
