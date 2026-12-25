@@ -7,7 +7,7 @@
 </div>
 <h1 align="center">AteVim</h1>
 
-**Atevim** is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
+🌌 **AteVim** (A Text Editor) is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
 
 > Minimal. Native Vim keymaps. Built for speed on Windows and beyond.
 
