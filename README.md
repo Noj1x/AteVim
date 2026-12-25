@@ -5,7 +5,7 @@
     height="110"
   />
 </div>
-<h1 align="center">AteVim</h1>
+<h1 align="center">AteVim: A Text Editor powered by Neovim</h1>
 
 🌌 **AteVim** (A Text Editor) is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
 
