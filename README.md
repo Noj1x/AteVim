@@ -1,6 +1,13 @@
-# 🌌 Atevim
+<div align="center" id="madewithlua">
+  <img
+    src="C:\User\Admin\AppData\Local\nvim\AteVim.png"
+    width="110"
+    height="110"
+  />
+</div>
+<h1 align="center">AteVim</h1>
 
-**Atevim** is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
+🌌 **Atevim** is a minimal, fast, and lightweight Neovim distribution built with Lua — designed for real-world projects without unnecessary bloat.
 
 > Minimal. Native Vim keymaps. Built for speed on Windows and beyond.
 
