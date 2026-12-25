@@ -1,6 +1,6 @@
 <div align="center" id="madewithlua">
   <img
-    src="C:\User\Admin\AppData\Local\nvim\AteVim.png"
+    src="AteVim.png"
     width="110"
     height="110"
   />
